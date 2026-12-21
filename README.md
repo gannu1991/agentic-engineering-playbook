@@ -1,5 +1,7 @@
 # Agentic Engineering Playbook
 
+![Agentic Engineering Playbook: ship production software with AI coding agents and small senior teams, without losing code ownership](social-preview.png)
+
 **An open-source playbook for shipping production software with AI coding agents and small senior teams, without losing code ownership or production reliability.**
 
 Three working documents from [Kompella Technologies](https://kompella.io/?utm_source=github&utm_medium=oss_playbook&utm_campaign=agentic-engineering-playbook), a fractional CTO and AI software firm. Copy them, fork them, adapt them to your own engineering organization. MIT licensed.
