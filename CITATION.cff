@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or reference this playbook, please cite it as below."
+title: "Agentic Engineering Playbook"
+abstract: "Open-source working documents for shipping production software with AI coding agents and small senior teams: human review gates for agentic delivery, a vendor code-ownership audit, and a forward-deployed engineer hiring rubric."
+type: software
+authors:
+  - family-names: "Kompella"
+    given-names: "Ganesh"
+    affiliation: "Kompella Technologies"
+    website: "https://kompella.io/team/ganesh-kompella"
+repository-code: "https://github.com/gannu1991/agentic-engineering-playbook"
+url: "https://kompella.io"
+license: MIT
+date-released: "2026-12-21"
+keywords:
+  - agentic engineering
+  - AI coding agents
+  - software delivery
+  - code review
+  - vendor lock-in
+  - fractional CTO
+  - engineering hiring
